@@ -4,6 +4,8 @@ import Counter from './Counter';
 import InputDisplay from "./InputDisplay"
 import StudentForm from "./Student-Form";
 import ProductCalculator from "./ProductCalculator";
+import Form from "./Form"
+import MyForm from "./MyForm";
 
 const CardWrapper = (props) => {
   const cardStyle = {
@@ -113,7 +115,11 @@ function App() {
       <InputDisplay/>
       <StudentForm />
       <ProductCalculator />
-    
+      <h1>Handling React Forms</h1>
+      <Form />
+      <hr/>
+      <h1>Multiple Input Fields</h1>
+      <MyForm />
     </div>
   );
 
